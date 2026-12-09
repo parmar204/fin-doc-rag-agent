@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local data & FAISS indexes
+data/vectorstore/*
+!data/vectorstore/.gitkeep
+data/raw/*.pdf
+
+# IDE & OS files
+.vscode/
+.DS_Store
+Thumbs.db
