@@ -1,0 +1,94 @@
+{
+  "config": {
+    "top_k": 5,
+    "use_mmr": true,
+    "total_cases": 3
+  },
+  "metrics": {
+    "hit_rate_at_5_pct": 100.0,
+    "mrr_at_5": 1.0,
+    "citation_compliance_pct": 100.0,
+    "negative_abstention_pct": 100.0,
+    "avg_retrieval_latency_ms": 62.55,
+    "avg_end_to_end_latency_sec": 6.11
+  },
+  "results": [
+    {
+      "question": "What is Linear Regression",
+      "expected_file": "DSML.pdf",
+      "expected_page": 185,
+      "is_answerable": true,
+      "retrieval_hit": true,
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "citation_compliant": true,
+      "retrieval_ms": 140.32,
+      "total_latency_sec": 10.32,
+      "retrieved_sources": [
+        [
+          "DSML.pdf",
+          185
+        ],
+        [
+          "DSML.pdf",
+          188
+        ],
+        [
+          "DSML.pdf",
+          199
+        ],
+        [
+          "DSML.pdf",
+          187
+        ],
+        [
+          "DSML.pdf",
+          209
+        ]
+      ]
+    },
+    {
+      "question": "What is backend?",
+      "expected_file": "Ch07. Web Development.pdf",
+      "expected_page": 5,
+      "is_answerable": true,
+      "retrieval_hit": true,
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "citation_compliant": true,
+      "retrieval_ms": 24.66,
+      "total_latency_sec": 4.97,
+      "retrieved_sources": [
+        [
+          "Ch07. Web Development.pdf",
+          5
+        ],
+        [
+          "Ch07. Web Development.pdf",
+          4
+        ],
+        [
+          "Ch07. Web Development.pdf",
+          7
+        ],
+        [
+          "Ch07. Web Development.pdf",
+          1
+        ],
+        [
+          "Ch07. Web Development.pdf",
+          4
+        ]
+      ]
+    },
+    {
+      "question": "What is the capital of France?",
+      "expected_file": null,
+      "expected_page": null,
+      "is_answerable": false,
+      "abstained_properly": true,
+      "retrieval_ms": 22.68,
+      "total_latency_sec": 3.05
+    }
+  ]
+}
